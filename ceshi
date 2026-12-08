@@ -1,0 +1,7 @@
+# 这是一个故意写得有漏洞的测试代码，用来测试 AI 的审计能力
+users = {"admin": "123456"} # 明文密码，AI 可能会指出这个问题
+
+def login(username, password):
+    if username in users and users[username] == password:
+        return "Login Success!"
+    return "Login Failed."
